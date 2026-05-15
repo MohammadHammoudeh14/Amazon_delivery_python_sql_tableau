@@ -1,8 +1,8 @@
-# Amazon Delivery Analysis Project 🚚📊
+# Amazon Delivery Analysis Project 
 
 This project provides a comprehensive end-to-end data analysis of Amazon delivery operations. It combines the power of **Python** for data cleaning and manipulation with **PostgreSQL** for deep analytical querying and data engineering.
 
-## 🛠 Project Workflow
+##  Project Workflow
 
 ### 1. Data Preprocessing & Manipulation (Python)
 The initial stage focused on preparing the raw data for analysis using Python (Pandas). Key steps included:
@@ -34,7 +34,7 @@ The final phase involved synthesizing the findings into a formal report. This in
 
 ---
 
-## 🚀 Technologies Used
+##  Technologies Used
 * **Languages:** Python (Pandas, Matplotlib/Seaborn), SQL.
 * **Database:** PostgreSQL.
 * **Tools:** Jupyter Notebook, Microsoft Word.
